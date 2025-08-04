@@ -37,7 +37,7 @@
 
 ### 📈 LeetCode Profile
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/mohitmj12?theme=dark&font=baloo)](https://leetcode.com/mohitmj12/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/MOHIT_JOSHI_?theme=dark&font=baloo)](https://leetcode.com/u/MOHIT_JOSHI_/)
 
 ---
 
